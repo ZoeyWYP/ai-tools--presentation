@@ -501,15 +501,15 @@
                     <p class="subtitle">过去做一个项目：找资料、看文献、整理数据、写代码、写报告、做PPT。每一步都需要自己从0开始。而现在当我们把AI接入到整个工作流程，不是让AI替我工作，而是让AI成为我的第二大脑、第二双手和第二个执行团队。</p>
                     <div class="grid grid3" style="margin-top:38px">
                         <div class="card">
-                            <h3>资料阶段</h3>
+                            <h3>资料层次</h3>
                             <p>Google Scholar找文献，NotebookLM读资料、提问题、做综述线索。</p>
                         </div>
                         <div class="card">
-                            <h3>实验阶段</h3>
+                            <h3>实验层次</h3>
                             <p>OpenCode进入项目目录，帮我合并CSV、写脚本、生成图表和报告。</p>
                         </div>
                         <div class="card">
-                            <h3>模型阶段</h3>
+                            <h3>模型层次</h3>
                             <p>ChatGPT做思路，OpenRouter调模型，DeepSeek接口做批量文本处理。</p>
                         </div>
                     </div>
@@ -617,12 +617,33 @@ Instagram
                         <p class="lead">不单单用来当搜索引擎、写文章，而是当成项目顾问，不断进行沟通，做项目拆解：确定研究问题、搭建报告结构、判断哪些指标适合分析。</p>
                         <div><span class="pill">项目拆解</span><span class="pill">报告结构</span><span
                                 class="pill">表达润色</span><span class="pill">方案比较</span></div>
-                        <div class="quote">例：如果你是研究员，你觉得这里面最值得分析的问题是什么？</div>
+                        <div class="quote">例：如果你是LLM文化领域的研究员，你怎么看当前LLM culture research的最大问题在于研究者更应该弄清楚我们测量模型的文化究竟是想要干什么？</div>
                     </div>
                     <div class="demo">
                         <div class="demoHead"><span class="dot"></span><span class="dot"></span><span
                                 class="dot"></span><span class="mini">prompt example</span></div>
-                        <div class="demoBody">“在这些平台里，Facebook和Instagram没有播放量，如果要评估国际传播效果，应该使用哪些更稳健的指标？”得到的结果不是直接照搬，而是作为修改报告结构的参考。</div>
+                        <div class="demoBody">请帮我优化这套新闻处理代码，并直接输出修改后的完整代码。
+
+需求如下：
+                        
+正文抓取太慢
+目前59条新闻需要约30分钟。
+优先使用 requests + trafilatura + BeautifulSoup 等静态方式获取正文。
+只有静态抓取失败时才使用浏览器。
+调用DeepSeek API生成100字左右的中文摘要
+支持批量处理、失败重试、断点续跑和缓存，避免重复调用。
+新增字段：summary_cn。
+识别是否为真实新闻正文
+输出：
+is_news
+content_quality
+例如：
+True, normal_news
+False, login_page
+False, navigation_page
+False, article_not_found
+......
+                        </div>
                     </div>
                 </div>
                 <div class="card"
@@ -663,7 +684,8 @@ Instagram
                     <div class="demoHead"><span class="dot"></span><span class="dot"></span><span
                             class="dot"></span><span class="mini">OpenCode task</span></div>
                     <div class="demoBody">真实任务示例：
-“请读取修改方案.md，统一分析周期为5月8日-5月22日，
+“请读取修改建议.md，根据其中的修改点修改初版报告，
+统一分析周期为5月8日-5月22日，
 重新计算指标，并把图表改成中文SVG格式。”
 OpenCode执行：读取文件 → 写Python脚本 → 生成数据 → 修改报告。</div>
                 </div>
